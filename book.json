@@ -1,0 +1,47 @@
+{
+  "title": "Reticula Documentation",
+  "description": "Decentralized infrastructure for verifiable entitlement management in the X402 Agent Economy",
+  "author": "Reticula Team",
+  "language": "en",
+  "gitbook": "3.2.3",
+  "root": "./",
+  "structure": {
+    "readme": "README.md"
+  },
+  "plugins": [
+    "theme-default",
+    "livereload",
+    "search",
+    "sharing",
+    "fontsettings"
+  ],
+  "pluginsConfig": {
+    "theme-default": {
+      "showLevel": true
+    },
+    "fontsettings": {
+      "theme": "white",
+      "family": "sans",
+      "size": 2
+    },
+    "sharing": {
+      "facebook": true,
+      "twitter": true,
+      "google": false,
+      "weibo": false,
+      "instapaper": false,
+      "vk": false,
+      "all": [
+        "facebook", "twitter", "google"
+      ]
+    }
+  },
+  "styles": {
+    "website": ".gitbook/styles/website.css",
+    "ebook": "styles/ebook.css",
+    "pdf": "styles/pdf.css",
+    "mobi": "styles/mobi.css",
+    "epub": "styles/epub.css"
+  }
+}
+

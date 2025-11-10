@@ -1,0 +1,9 @@
+/* PDF specific styles */
+body {
+  color: #1f2937;
+}
+
+.page-break {
+  page-break-after: always;
+}
+
