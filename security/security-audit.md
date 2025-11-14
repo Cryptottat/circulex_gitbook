@@ -1,8 +1,8 @@
 # Security Audit and Integrity
 
-## Trust Assurance
+## Trust & Assurance
 
-Reticula relies on the security of the underlying blockchain (Solana/Base/etc.) and the cryptographic integrity of the X402 standard.
+Circulex relies on the security of the underlying blockchain (Solana/Base/etc.) and the cryptographic integrity of the X402 standard.
 
 ### Key Defenses:
 

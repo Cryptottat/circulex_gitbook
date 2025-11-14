@@ -1,13 +1,13 @@
-# Verifying User Entitlement
+# Verifying Access Entitlement
 
 ## The Verification API
 
-Service providers use a simplified read-only function on the Reticula contract for verification.
+Service providers use a simplified read-only function on the Circulex contract for verification.
 
 ```javascript
 // Pseudocode for API Gateway Check
 function checkAccess(agentWalletAddress, apiTargetHash) {
-    const isValid = ReticulaContract.call('isValidCertificate', [agentWalletAddress, apiTargetHash]);
+    const isValid = CirculexContract.call('isValidCertificate', [agentWalletAddress, apiTargetHash]);
     if (isValid) {
         return 200; // Access Granted
     } else {

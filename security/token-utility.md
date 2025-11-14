@@ -2,9 +2,9 @@
 
 ## Protocol Fees
 
-Reticula charges a minimal fee (e.g., 0.05% of the X402 transaction value) for minting and maintaining the SBT registry. This fee sustains the Listener Network and contract maintenance.
+Circulex charges a minimal fee (e.g., 0.05% of the X402 transaction value) for minting and maintaining the SBT registry. This fee sustains the Listener Network and contract maintenance.
 
-## $RTC Utility (Placeholder)
+## Token Utility
 
 While detailed tokenomics are external, the $RTC token serves to:
 

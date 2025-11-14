@@ -1,8 +1,8 @@
-# ZK-Proof Verification Layer (Future Integration)
+# ZK-Proof Verification Layer
 
 ## Enhancing Trustless Verification
 
-While the core protocol is functional without it, Reticula is architected to integrate an optional Zero-Knowledge Proof layer for advanced scenarios.
+While the core protocol is functional without it, Circulex is architected to integrate an optional Zero-Knowledge Proof layer for advanced scenarios.
 
 ### ZK Use Case: Privacy-Preserving Proof of Spending
 

@@ -1,8 +1,8 @@
-# The Certification Token (SBT) Specification
+# Certification Token (SBT) Specification
 
 ## Soulbound and Non-Transferable
 
-Reticula Tokens adhere to an extended ERC-721/SPL standard that enforces non-transferability, meaning the `transfer()` function is disabled. This is crucial for maintaining the integrity of the purchase proof.
+Circulex Tokens adhere to an extended ERC-721/SPL standard that enforces non-transferability, meaning the `transfer()` function is disabled. This is crucial for maintaining the integrity of the purchase proof.
 
 ### Key On-Chain Metadata Fields:
 

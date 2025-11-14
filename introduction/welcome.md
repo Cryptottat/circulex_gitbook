@@ -1,18 +1,18 @@
-# Welcome to Reticula: The Universal Proof of Purchase
+# Welcome to Circulex: Universal Purchase Verification
 
-**Reticula is not just a protocol; it is the final piece of infrastructure required for the X402 Agent Economy to achieve its full potential.**
+**Circulex is not just a protocol; it is the essential component of infrastructure required for the X402 Agent Economy to achieve its full potential.**
 
-The X402 standard solved the "how to pay" problem for machines. Reticula solves the critical post-payment problem: **"How does the machine prove payment?"**
+The X402 standard solved the "how to pay" problem for machines. Circulex solves the crucial post-payment challenge: **"How does the machine prove payment?"**
 
 We are the decentralized mechanism that links instantaneous X402 micropayments to permanent, unforgeable on-chain access rights.
 
-## Our Core Thesis: The Digital Receipt Must Be Sovereign
+## Our Core Thesis: Sovereign Digital Receipts
 
 In the world of autonomous agents and perpetual APIs, relying on a centralized database for purchase verification is a critical liability. If the database goes down, all paid access stops. If it is compromised, revenue streams are threatened.
 
-Reticula eliminates this risk by issuing **Soulbound Tokens (SBTs)**—non-transferable digital certificates—directly upon successful X402 transaction confirmation. Your payment receipt becomes a tamper-proof asset, granting access immediately and reliably.
+Circulex eliminates this risk by issuing **Soulbound Tokens (SBTs)**—non-transferable digital certificates—directly upon successful X402 transaction confirmation. Your payment receipt becomes a tamper-resistant asset, granting access immediately and reliably.
 
-## Reticula at a Glance
+## Circulex at a Glance
 
 | Feature | Description | Benefit to Ecosystem |
 | :--- | :--- | :--- |
@@ -22,5 +22,5 @@ Reticula eliminates this risk by issuing **Soulbound Tokens (SBTs)**—non-trans
 
 ---
 
-**Navigate to the 'Technical Architecture' section to understand how we transform a simple payment into an immutable right.**
+**Navigate to the 'Technical Architecture' section to understand how we transform payments into immutable rights.**
 
